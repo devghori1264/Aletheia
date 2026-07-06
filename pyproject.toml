@@ -78,8 +78,8 @@ dependencies = [
     "psycopg2-binary>=2.9.9",
     
     # Deep Learning
-    "torch>=2.1.0",
-    "torchvision>=0.16.0",
+    "torch>=2.12.1",
+    "torchvision>=0.27.1",
     "timm>=0.9.12",
     "einops>=0.7.0",
     
@@ -113,7 +113,7 @@ dependencies = [
     
     # Report Generation
     "weasyprint>=60.0",
-    "Jinja2>=3.1.2",
+    "Jinja2>=3.1.6",
 ]
 
 # =============================================================================
